@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After deploying, replace YOUR-SITE-URL and remove the "#" below:
 Sitemap: https://javaanne.github.io/portfolio/sitemap.xml
